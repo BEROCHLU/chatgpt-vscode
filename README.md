@@ -1,4 +1,4 @@
-## Unofficial Patch for the [chatgpt-vscode](https://github.com/ai-genie/chatgpt-vscode) Extension
+## Unofficial Patch for the [Genie AI](https://github.com/ai-genie/chatgpt-vscode) (VSCode Extension)
 
 Patch series (`V0.0.13-unofficial.x`) — see [CHANGELOG.md](./CHANGELOG.md) for full details.
 
