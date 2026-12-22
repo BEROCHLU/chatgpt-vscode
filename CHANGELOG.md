@@ -2,6 +2,12 @@
 
 All notable changes to the [ChatGPT](https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode) extension will be documented in this file.
 
+## [V0.0.13-unofficial.14] 🛠️ Added support for GPT-6.3 Astra - 2026-12-22
+
+### `package.json`
+
+- Added `gpt-6.3-astra` to the model choices.
+
 ## [V0.0.13-unofficial.13] 🛠️ Increased git diff buffer limit & default maxTokens - 2026-11-22
 
 ### `package.json`
